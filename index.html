@@ -97,6 +97,23 @@
           </a>
         </div>
       </div>
+
+      <div class="hero__avatar" role="img" aria-label="Interactive holographic portrait of Gowtam — move your cursor to disperse the dots">
+        <div class="hero__avatar-glow" aria-hidden="true"></div>
+        <div class="hero__avatar-frame">
+          <canvas
+            id="hero-pixel-canvas"
+            class="hero__avatar-canvas"
+            width="420"
+            height="420"
+          ></canvas>
+        </div>
+        <div class="hero__hologram" aria-hidden="true">
+          <div class="hero__hologram-beam"></div>
+          <div class="hero__hologram-ring"></div>
+          <div class="hero__hologram-floor"></div>
+        </div>
+      </div>
     </section>
 
     <!-- About Section -->
@@ -116,8 +133,9 @@
           
           <p>
             I'm a recent Computer Science graduate from Simon Fraser University with a passion for 
-            creating innovative software solutions. Currently working as a Junior Research and Design 
-            Engineer at Stratosfy, where I develop critical notification systems and data analysis tools.
+            creating innovative software solutions. Currently a Software Engineer Intern at SoranoAI, 
+            building full-stack AI weather intelligence products, after shipping notification systems 
+            and data tools as an R&amp;D Engineer at Stratosfy.
           </p>
           
           <p>
@@ -128,7 +146,7 @@
           
           <div class="about__stats">
             <div class="stat">
-              <div class="stat__number">1</div>
+              <div class="stat__number">2</div>
               <div class="stat__label">Years Experience</div>
             </div>
             <div class="stat">
@@ -152,6 +170,37 @@
       </header>
       
       <div class="experience__timeline">
+        <!-- SoranoAI Role -->
+        <article class="timeline-item reveal">
+          <div class="timeline-card">
+            <header class="timeline-card__header">
+              <div>
+                <h3 class="timeline-card__title">Software Engineer Intern</h3>
+                <p class="timeline-card__company">SoranoAI (StartX, Techstars)</p>
+              </div>
+              <div class="timeline-card__meta">
+                <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Vancouver, BC</span>
+                <span><i class="fas fa-calendar" aria-hidden="true"></i> Mar 2026 – Present</span>
+              </div>
+            </header>
+            
+            <ul class="timeline-card__list">
+              <li>
+                Building <strong>full-stack features</strong> for Kumo, SoranoAI's autonomous weather AI 
+                that turns complex meteorological data into actionable intelligence for prediction markets.
+              </li>
+              <li>
+                Contributed to shipping <strong>Kumo Solar</strong> and <strong>Kumo Marine</strong> products, 
+                helping bring AI-powered weather intelligence to new industrial use cases.
+              </li>
+              <li>
+                Collaborating with a distributed StartX/Techstars-backed team on product engineering, 
+                APIs, and UI for weather-risk insights used by traders and operators.
+              </li>
+            </ul>
+          </div>
+        </article>
+
         <!-- Junior Engineer Role -->
         <article class="timeline-item reveal">
           <div class="timeline-card">
@@ -162,7 +211,7 @@
               </div>
               <div class="timeline-card__meta">
                 <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Ottawa, ON</span>
-                <span><i class="fas fa-calendar" aria-hidden="true"></i> Sept 2025 – Present</span>
+                <span><i class="fas fa-calendar" aria-hidden="true"></i> Sept 2025 – Feb 2026</span>
               </div>
             </header>
             
